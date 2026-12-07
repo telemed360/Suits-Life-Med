@@ -20,8 +20,8 @@ export const site = {
   /** ⚠️ PENDENTE: WhatsApp como aparece no site (ex.: "(11) 99999-9999"). */
   whatsappLabel: "",
 
-  /** ⚠️ PENDENTE: endereço do consultório virtual (plataforma de teleconsulta). */
-  clinicUrl: "",
+  /** Endereço do consultório virtual (plataforma de teleconsulta). */
+  clinicUrl: "https://clinica.suitslifemed7.com.br",
 
   /** Dados jurídicos que aparecem no rodapé. */
   legal: {
