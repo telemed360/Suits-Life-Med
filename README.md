@@ -53,8 +53,9 @@ Praticamente tudo que muda com frequência está em **um único arquivo**:
    (Razão social e CNPJ já estão preenchidos: 61.523.679 NATALIA VALLESCA SANTOS — CNPJ 61.523.679/0001-98.)
 
 Já configurados: `site.whatsapp` (71 99652-4646), `site.clinicUrl`
-(`clinica.assfarma.com.br`, usado no botão "Consultório virtual") e os três
-`plans[].checkoutUrl` (individual, casal e familiar) na conta da Suits Life Med.
+(`clinica.assfarma.com.br`, usado no botão "Consultório virtual") e os nove
+`checkoutUrl` dos planos (individual, casal e familiar, nos três níveis de crédito)
+em `planGroups[].tiers[]`, apontando para `clinica.suitslifemed7.com.br`.
 
 Cada plano abre o `checkoutUrl` quando ele existe; sem `checkoutUrl`, o botão
 cai automaticamente no WhatsApp com uma mensagem pronta.

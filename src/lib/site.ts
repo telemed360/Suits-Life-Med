@@ -122,9 +122,27 @@ export const planGroups: PlanGroup[] = [
     who: "Para o titular",
     coverage: "Consultas ilimitadas para o titular",
     tiers: [
-      { code: "A01", level: 1, price: "49,90", credit: "120,00" },
-      { code: "A02", level: 2, price: "59,90", credit: "250,00" },
-      { code: "A03", level: 3, price: "69,90", credit: "400,00" },
+      {
+        code: "A01",
+        level: 1,
+        price: "49,90",
+        credit: "120,00",
+        checkoutUrl: "https://clinica.suitslifemed7.com.br/checkout/30d64c57-87f1-4314-8f77-ecb85432ebc4/",
+      },
+      {
+        code: "A02",
+        level: 2,
+        price: "59,90",
+        credit: "250,00",
+        checkoutUrl: "https://clinica.suitslifemed7.com.br/checkout/434dcc08-eb6d-435e-a25b-58a9bf125330/",
+      },
+      {
+        code: "A03",
+        level: 3,
+        price: "69,90",
+        credit: "400,00",
+        checkoutUrl: "https://clinica.suitslifemed7.com.br/checkout/44e854a7-eab8-46c0-a039-1c26f097740e/",
+      },
     ],
   },
   {
@@ -133,9 +151,27 @@ export const planGroups: PlanGroup[] = [
     who: "Titular + cônjuge",
     coverage: "Consultas ilimitadas para titular + cônjuge",
     tiers: [
-      { code: "A04", level: 1, price: "79,90", credit: "240,00" },
-      { code: "A05", level: 2, price: "89,90", credit: "500,00" },
-      { code: "A06", level: 3, price: "99,90", credit: "800,00" },
+      {
+        code: "A04",
+        level: 1,
+        price: "79,90",
+        credit: "240,00",
+        checkoutUrl: "https://clinica.suitslifemed7.com.br/checkout/a3c7c1cc-6ec0-4def-98c2-fb161d847357/",
+      },
+      {
+        code: "A05",
+        level: 2,
+        price: "89,90",
+        credit: "500,00",
+        checkoutUrl: "https://clinica.suitslifemed7.com.br/checkout/a632d1fe-aecb-4e5b-85f9-08291b48a1f1/",
+      },
+      {
+        code: "A06",
+        level: 3,
+        price: "99,90",
+        credit: "800,00",
+        checkoutUrl: "https://clinica.suitslifemed7.com.br/checkout/058a3a0a-b01f-4fac-a625-987f989491c0/",
+      },
     ],
   },
   {
@@ -144,9 +180,27 @@ export const planGroups: PlanGroup[] = [
     who: "Titular + 3 dependentes",
     coverage: "Consultas ilimitadas para titular + 3 dependentes",
     tiers: [
-      { code: "A07", level: 1, price: "129,90", credit: "480,00" },
-      { code: "A08", level: 2, price: "159,90", credit: "1.000,00" },
-      { code: "A09", level: 3, price: "169,90", credit: "1.600,00" },
+      {
+        code: "A07",
+        level: 1,
+        price: "129,90",
+        credit: "480,00",
+        checkoutUrl: "https://clinica.suitslifemed7.com.br/checkout/e20ccf28-7764-43dc-9047-5e02a3680d4a/",
+      },
+      {
+        code: "A08",
+        level: 2,
+        price: "159,90",
+        credit: "1.000,00",
+        checkoutUrl: "https://clinica.suitslifemed7.com.br/checkout/c354b464-b274-4f04-b2bd-524f05d225eb/",
+      },
+      {
+        code: "A09",
+        level: 3,
+        price: "169,90",
+        credit: "1.600,00",
+        checkoutUrl: "https://clinica.suitslifemed7.com.br/checkout/8cea026b-0c3c-4065-a51c-69cae3b9ad36/",
+      },
     ],
   },
 ];
